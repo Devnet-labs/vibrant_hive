@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --hive-bg: #ffffff;
+  --hive-fg: #0a1b3d;
+}
+
+html, body {
+  background: var(--hive-bg);
+  color: var(--hive-fg);
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  .container-x {
+    @apply max-w-7xl mx-auto px-6 lg:px-10;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-hive-700 px-5 py-2.5 text-white font-medium shadow-hive hover:bg-hive-800 transition;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-hive-200 px-5 py-2.5 text-hive-800 font-medium hover:bg-hive-50 transition;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full bg-hive-50 text-hive-700 px-3 py-1 text-xs font-semibold uppercase tracking-wider;
+  }
+  .h-display {
+    @apply text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-hive-950;
+  }
+  .h-section {
+    @apply text-3xl md:text-4xl font-bold tracking-tight text-hive-950;
+  }
+  .card {
+    @apply rounded-2xl border border-hive-100 bg-white p-6 shadow-sm hover:shadow-hive transition;
+  }
+  .link-soft {
+    @apply text-hive-700 hover:text-hive-900 transition;
+  }
+}
