@@ -41,8 +41,8 @@ export default function Footer() {
         <div>
           <Logo />
           <p className="mt-4 text-sm text-hive-800/80 max-w-xs">
-            AI-powered marketing built for compliance and brand excellence.
-            From idea to launch — faster, safer, on-brand.
+            One team that brings structure, execution, and accountability to
+            your whole marketing engine. Less waste. More momentum.
           </p>
         </div>
         {columns.map((c) => (
@@ -64,7 +64,7 @@ export default function Footer() {
         <div className="container-x py-6 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-hive-800/70">
           <p>© {new Date().getFullYear()} VibrantHive. All rights reserved.</p>
           <p className="flex gap-5">
-            <span>GxP</span> <span>SOC 2</span> <span>GDPR</span>
+            <span>Strategy</span> <span>Execution</span> <span>Performance</span>
           </p>
         </div>
       </div>

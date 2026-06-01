@@ -4,14 +4,14 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "VibrantHive — AI-Powered Marketing for Regulated Brands",
+  title: "VibrantHive — One Coordinated Marketing System for Growing Businesses",
   description:
-    "VibrantHive empowers brand and marketing teams to create and launch content faster with built-in compliance, brand integrity, and AI precision.",
+    "VibrantHive helps growing businesses turn scattered marketing into coordinated growth — with clear strategy, connected execution, and measurable performance.",
   metadataBase: new URL("https://www.vibranthive.com"),
   openGraph: {
     title: "VibrantHive",
     description:
-      "From idea to launch — faster, safer, on-brand. AI-powered marketing for regulated industries.",
+      "Marketing is a blur. We make it buzz. One team that brings structure, execution, and accountability to your whole marketing engine.",
     type: "website",
   },
 };

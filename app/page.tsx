@@ -1,26 +1,20 @@
 import HeroNew from "@/components/home/HeroNew";
-import LogoMarquee from "@/components/home/LogoMarquee";
-import ProductDemo from "@/components/home/ProductDemo";
-import ModuleSlider from "@/components/home/ModuleSlider";
+import Intro from "@/components/home/Intro";
+import WhatWeHandle from "@/components/home/WhatWeHandle";
 import WhyHive from "@/components/home/WhyHive";
-import AnimatedStats from "@/components/home/AnimatedStats";
-import IndustriesRow from "@/components/home/IndustriesRow";
-import TestimonialSlider from "@/components/home/TestimonialSlider";
-import FAQ from "@/components/home/FAQ";
+import HowWeWork from "@/components/home/HowWeWork";
+import IdealFit from "@/components/home/IdealFit";
 import CTA from "@/components/CTA";
 
 export default function HomePage() {
   return (
     <>
       <HeroNew />
-      <LogoMarquee />
-      <ProductDemo />
+      <Intro />
+      <WhatWeHandle />
       <WhyHive />
-      <ModuleSlider />
-      <AnimatedStats />
-      <IndustriesRow />
-      <TestimonialSlider />
-      <FAQ />
+      <HowWeWork />
+      <IdealFit />
       <CTA />
     </>
   );

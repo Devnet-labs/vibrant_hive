@@ -31,8 +31,8 @@ export default function Navbar() {
           <Link href="/contact" className="btn-ghost text-sm">
             Contact
           </Link>
-          <Link href="/contact?demo=1" className="btn-primary text-sm">
-            Book a demo
+          <Link href="/contact?assessment=1" className="btn-primary text-sm">
+            Get a marketing assessment
           </Link>
         </div>
         <button
@@ -57,7 +57,7 @@ export default function Navbar() {
               </Link>
             ))}
             <Link href="/contact" className="btn-primary mt-2 w-full">
-              Book a demo
+              Get a marketing assessment
             </Link>
           </div>
         </div>
